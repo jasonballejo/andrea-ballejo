@@ -80,19 +80,16 @@ arquivos mantendo os mesmos nomes** (ou ajuste o `src` no componente indicado):
 
 | Arquivo                      | Onde aparece            | Proporção sugerida | Componente            |
 | ---------------------------- | ----------------------- | ------------------ | --------------------- |
-| `hero.jpg`                   | Fundo do topo (hero)    | paisagem ~16:9     | `components/Hero.tsx` |
+| `cta-portrait2.jpeg`         | Fundo do topo (hero)    | retrato ~3:4       | `components/Hero.tsx` |
 | `about-portrait.jpg`         | Seção Sobre             | retrato 4:5        | `components/About.tsx` |
 | `detail-brush.jpg`           | Detalhe sobreposto      | retrato 3:4        | `components/About.tsx` |
 | `cta-portrait.jpg`           | CTA final               | paisagem ~16:11    | `components/ClosingCTA.tsx` |
 | `og-image.jpg`               | Compartilhamento (SEO)  | 1200×630           | `app/layout.tsx`      |
 
-> As imagens atuais são **placeholders**. O fundo do hero (`hero.jpg`) é uma
-> ilustração de escova gerada como placeholder — para usar a foto real, basta
-> **substituir o arquivo `public/images/hero.jpg`** pela imagem da cliente
-> (mesmo nome, formato paisagem; assim o site usa automaticamente). As demais
-> são do Unsplash. Revise o texto `alt` (em pt-BR) de cada imagem no respectivo
-> componente para manter a acessibilidade. (O retrato original está salvo em
-> `public/images/hero-portrait-girl.jpg`, caso queira reutilizá-lo.)
+> O hero agora usa `cta-portrait2.jpeg` (retrato da cliente). Para trocar,
+> substitua o arquivo ou atualize o `src` em `components/Hero.tsx`. As demais
+> imagens de placeholder são do Unsplash. Revise o texto `alt` (em pt-BR) de
+> cada imagem no respectivo componente para manter a acessibilidade.
 
 Sobreposição de degradê slate: o efeito de "texto sobre foto" é feito com camadas
 de gradiente nos componentes `Hero.tsx` e `ClosingCTA.tsx` — ajuste as opacidades
@@ -168,3 +165,4 @@ vercel --prod # produção
 - [ ] Lista final de tratamentos (`services`)
 - [ ] Fotos reais em `public/images/` + textos `alt`
 - [ ] Domínio final em `siteConfig.url`
+# andrea-ballejo
