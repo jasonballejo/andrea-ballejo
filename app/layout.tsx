@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: "/images/og-image.jpg",
+        url: "/images/about-portrait.jpg",
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} — ${siteConfig.role} em ${siteConfig.location.region}`,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — ${siteConfig.role}`,
     description: siteConfig.description,
-    images: ["/images/og-image.jpg"],
+    images: ["/images/about-portrait.jpg"],
   },
   robots: { index: true, follow: true },
 };
