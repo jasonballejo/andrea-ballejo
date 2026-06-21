@@ -72,7 +72,7 @@ export default function Footer() {
               </div>
 
               {/* Horários */}
-              <div>
+              {/* <div>
                 <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.24em] text-slate-300">
                   Horários
                 </h3>
@@ -90,7 +90,7 @@ export default function Footer() {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </div> */}
             </div>
           </div>
 
