@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────────────────────
+   DESIGN TOKENS  →  expostos como utilitários Tailwind + variáveis CSS
+   (ex.: bg-slate-500, text-cream, border-slate-300, font-serif …)
+   ─────────────────────────────────────────────────────────────── */
+@theme {
+  /* Paleta — slate dusty blue-grey + areia quente */
+  --color-slate-900: #3a444c; /* texto principal, rodapé */
+  --color-slate-700: #59666f; /* texto secundário, bordas */
+  --color-slate-500: #7e8e99; /* azul-acinzentado dominante */
+  --color-slate-300: #a7b3bb; /* acentos suaves, divisores */
+  --color-slate-100: #d8dee2; /* fundos em tom claro */
+  --color-cream: #e7dfd2; /* areia quente — botões, destaques */
+  --color-ivory: #f6f3ed; /* off-white — fundo padrão */
+
+  /* Tipografia (variáveis vêm do next/font em layout.tsx) */
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+  --font-script: var(--font-ephesis), cursive;
+
+  /* Curva de animação para os reveals */
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* ───────────────────────────────────────────────────────────────
+   BASE
+   ─────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* compensa o header fixo ao pular para âncoras */
+    scroll-padding-top: 5.5rem;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-slate-900);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: var(--color-cream);
+    color: var(--color-slate-900);
+  }
+
+  /* Foco visível e acessível em qualquer elemento interativo */
+  :focus-visible {
+    outline: 2px solid var(--color-slate-700);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Tipografia fluida básica para títulos serifados */
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* ───────────────────────────────────────────────────────────────
+   REVEAL ON SCROLL  (fade + slide-up sutil)
+   ─────────────────────────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.9s var(--ease-soft),
+    transform 0.9s var(--ease-soft);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Linha de detalhe / hairline animada nos títulos */
+.rule-grow {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.1s var(--ease-soft);
+}
+.is-visible .rule-grow,
+.rule-grow.is-visible {
+  transform: scaleX(1);
+}
+
+/* ───────────────────────────────────────────────────────────────
+   REDUCED MOTION  →  sem animações nem smooth-scroll
+   ─────────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .rule-grow {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
