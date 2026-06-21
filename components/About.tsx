@@ -23,7 +23,7 @@ export default function About() {
               />
             </div>
             {/* Detalhe sobreposto */}
-            <div className="absolute -bottom-7 -right-4 w-32 overflow-hidden rounded-[4px] border-4 border-ivory shadow-[0_20px_40px_-20px_rgba(58,68,76,0.5)] sm:w-40 md:-right-7 md:w-44">
+            {/* <div className="absolute -bottom-7 -right-4 w-32 overflow-hidden rounded-[4px] border-4 border-ivory shadow-[0_20px_40px_-20px_rgba(58,68,76,0.5)] sm:w-40 md:-right-7 md:w-44">
               <div className="relative aspect-[3/4]">
                 <Image
                   src="/images/detail-brush.jpg"
@@ -33,7 +33,7 @@ export default function About() {
                   className="object-cover"
                 />
               </div>
-            </div>
+            </div> */}
           </div>
         </Reveal>
 

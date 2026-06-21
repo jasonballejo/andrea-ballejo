@@ -7,8 +7,8 @@ export default function ClosingCTA() {
   return (
     <section className="relative flex min-h-[80vh] items-center overflow-hidden bg-ivory">
       <Image
-        src="/images/cta-toothbrush.jpg"
-        alt="Escova de dente sobre fundo suave em tons de areia"
+        src="/images/cta-portrait.jpg"
+        alt="Retrato de um dentista sorrindo, representando a confiança e a saúde bucal que oferecemos."
         fill
         sizes="100vw"
         className="object-cover object-center"

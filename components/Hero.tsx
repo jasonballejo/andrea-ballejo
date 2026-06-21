@@ -12,8 +12,8 @@ export default function Hero() {
     >
       {/* Imagem de fundo (escova de dente) */}
       <Image
-        src="/images/hero.jpg"
-        alt="Escova de dente sobre fundo suave em tons de azul-acinzentado e areia"
+        src="/images/cta-portrait2.jpeg"
+        alt="Paciente sorrindo após atendimento odontológico"
         fill
         priority
         sizes="100vw"
