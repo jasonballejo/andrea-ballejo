@@ -69,6 +69,10 @@ export const metadata: Metadata = {
     images: ["/images/about-portrait.jpg"],
   },
   robots: { index: true, follow: true },
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+  },
 };
 
 export const viewport: Viewport = {
