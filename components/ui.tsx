@@ -64,8 +64,8 @@ export function Hairline({ className = "" }: { className?: string }) {
 type WhatsAppButtonProps = {
   label?: string;
   message?: string;
-  /** "cream" para fundos claros/escuros; "outline" para variação discreta. */
-  variant?: "cream" | "outline";
+  /** "cream" para fundos claros/escuros; "outline" para variação discreta; "slate" para azul temático. */
+  variant?: "cream" | "outline" | "slate";
   size?: "md" | "lg";
   className?: string;
 };
@@ -85,6 +85,8 @@ export function WhatsAppButton({
       "bg-cream text-slate-900 hover:bg-[#dccdb8] shadow-[0_1px_30px_-12px_rgba(58,68,76,0.5)]",
     outline:
       "border border-slate-300/70 text-current hover:bg-white/10 hover:border-current",
+    slate:
+      "bg-slate-300 text-slate-900 hover:bg-slate-500 hover:text-ivory shadow-[0_1px_30px_-12px_rgba(58,68,76,0.5)]",
   };
 
   return (

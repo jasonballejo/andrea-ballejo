@@ -40,11 +40,11 @@ export default function Section({
 
   return (
     <Tag
-      id={id}
-      className={`relative scroll-mt-24 ${backgrounds[bg]} ${padding} ${className}`}
+      className={`relative ${backgrounds[bg]} ${padding} ${className}`}
     >
       <div
-        className={`mx-auto w-full max-w-6xl px-6 md:px-10 ${containerClassName}`}
+        id={id}
+        className={`mx-auto w-full max-w-6xl px-6 md:px-10 scroll-mt-24 ${containerClassName}`}
       >
         {children}
       </div>
