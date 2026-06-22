@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { siteConfig } from "@/lib/site-config";
 import { WhatsAppButton } from "./ui";
 
@@ -60,12 +61,18 @@ export default function Header() {
         <a
           href="#inicio"
           onClick={() => setMenuOpen(false)}
-          className={`font-serif text-xl tracking-wide transition-colors duration-300 md:text-[1.4rem] ${
-            onLight ? "text-slate-900" : "text-ivory"
-          }`}
+          className="flex items-center"
         >
-          <span className="font-light">Dra.</span>{" "}
-          <span className="font-medium">Andrea Ballejo</span>
+          <Image
+            src="/images/logo.png"
+            alt="Dra. Andrea Ballejo"
+            width={280}
+            height={84}
+            className={`h-20 w-auto object-contain transition-all duration-300 ${
+              onLight ? "" : "brightness-0 invert"
+            }`}
+            priority
+          />
         </a>
 
         {/* Navegação desktop */}
