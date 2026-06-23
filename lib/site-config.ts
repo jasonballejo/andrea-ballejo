@@ -13,7 +13,7 @@ export const siteConfig = {
   name: "Dra. Andrea Ballejo",
   shortName: "Andrea Ballejo",
   role: "Cirurgiã-Dentista",
-  cro: "CRO-PR 00000", // [CONFIRMAR] número de registro no Conselho
+  cro: "PR-CD-40803", // [CONFIRMAR] número de registro no Conselho
   tagline: "Um sorriso muda tudo.",
   description:
     "Odontologia com atendimento humanizado em Maringá – PR. Estética, prevenção e cuidado em um ambiente acolhedor, no ritmo de cada paciente.",

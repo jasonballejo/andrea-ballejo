@@ -68,8 +68,8 @@ export default function Header() {
             alt="Dra. Andrea Ballejo"
             width={280}
             height={84}
-            className={`h-20 w-auto object-contain transition-all duration-300 ${
-              onLight ? "" : "brightness-0 invert"
+            className={`h-20 w-auto object-contain transition-all duration-300 brightness-0 ${
+              onLight ? "" : "invert"
             }`}
             priority
           />
