@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope, Ephesis } from "next/font/google";
 import { siteConfig } from "@/lib/site-config";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next"
 
 /* —— Fontes —————————————————————————————————————————————————————— */
 const cormorant = Cormorant_Garamond({
@@ -88,7 +89,10 @@ export default function RootLayout({
       lang="pt-BR"
       className={`${cormorant.variable} ${manrope.variable} ${ephesis.variable}`}
     >
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
