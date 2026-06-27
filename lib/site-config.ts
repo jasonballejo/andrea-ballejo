@@ -100,6 +100,10 @@ export const siteConfig = {
       title: "Avaliação e check-up",
       description: "Um diagnóstico atento é o primeiro passo do cuidado.",
     },
+    {
+      title: "Harmonização facial",
+      description: "Procedimentos estéticos não cirúrgicos que equilibram os traços do rosto, realçando a beleza natural e suavizando sinais do envelhecimento.",
+    },
   ],
 
   // —— Diferenciais ———————————————————————————————————————————————

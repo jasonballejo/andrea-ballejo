@@ -126,7 +126,15 @@ export default function Footer() {
         {/* Barra inferior */}
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center">
           <p className="font-sans text-xs font-light text-slate-300">
-            © {year} {siteConfig.name}. Todos os direitos reservados.
+            © {year} {siteConfig.name}. Todos os direitos reservados. Desenvolvido por{" "}
+            <a
+              href="https://jasonballejo.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold underline transition-colors hover:text-ivory"
+            >
+              Ballejo Services
+            </a>
           </p>
           <a
             href="#inicio"
