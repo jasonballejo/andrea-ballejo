@@ -5,14 +5,14 @@
    (ex.: bg-slate-500, text-cream, border-slate-300, font-serif …)
    ─────────────────────────────────────────────────────────────── */
 @theme {
-  /* Paleta — slate dusty blue-grey + areia quente */
-  --color-slate-900: #3a444c; /* texto principal, rodapé */
-  --color-slate-700: #59666f; /* texto secundário, bordas */
-  --color-slate-500: #7e8e99; /* azul-acinzentado dominante */
-  --color-slate-300: #a7b3bb; /* acentos suaves, divisores */
-  --color-slate-100: #d8dee2; /* fundos em tom claro */
-  --color-cream: #e7dfd2; /* areia quente — botões, destaques */
-  --color-ivory: #f6f3ed; /* off-white — fundo padrão */
+  /* Paleta — navy + azul-aço + areia quente */
+  --color-slate-900: #3c4d65; /* texto principal, rodapé */
+  --color-slate-700: #506882; /* texto secundário, bordas */
+  --color-slate-500: #6d8fa2; /* azul-aço dominante */
+  --color-slate-300: #a7bdca; /* azul claro suave, divisores */
+  --color-slate-100: #cbcac7; /* cinza-prata claro */
+  --color-cream: #d6bca9; /* areia quente — botões, destaques */
+  --color-ivory: #f5f2ed; /* off-white — fundo padrão */
 
   /* Tipografia (variáveis vêm do next/font em layout.tsx) */
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
