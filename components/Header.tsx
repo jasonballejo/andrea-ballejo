@@ -64,13 +64,11 @@ export default function Header() {
           className="flex items-center"
         >
           <Image
-            src="/images/logo.png"
+            src="/images/horizontalLogo250x100.PNG"
             alt="Dra. Andrea Ballejo"
-            width={280}
-            height={84}
-            className={`h-20 w-auto object-contain transition-all duration-300 brightness-0 ${
-              onLight ? "" : "invert"
-            }`}
+            width={350}
+            height={140}
+            className="w-52 h-auto object-contain"
             priority
           />
         </a>
