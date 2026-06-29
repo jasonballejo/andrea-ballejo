@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Manrope, Ephesis } from "next/font/google";
 import { siteConfig } from "@/lib/site-config";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next"
+import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics"
 
 /* —— Fontes —————————————————————————————————————————————————————— */
 const cormorant = Cormorant_Garamond({
@@ -92,6 +93,7 @@ export default function RootLayout({
       <body className="antialiased">
         {children}
         <Analytics />
+        <GoogleAnalytics />
       </body>
     </html>
   );
